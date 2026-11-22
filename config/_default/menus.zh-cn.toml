@@ -1,0 +1,49 @@
+# -- 主菜单 --
+
+[[main]]
+  name = "文章"
+  pageRef = "posts"
+  weight = 10
+
+[[main]]
+  name = "便签"
+  pageRef = "notes"
+  weight = 20
+
+[[main]]
+  name = "关于"
+  pageRef = "about"
+  weight = 30
+
+[[main]]
+  name = "行情"
+  weight = 35
+
+[[main]]
+  name = "NoKYC"
+  parent = "行情"
+  url = "https://nonkyc.io/markets"
+  weight = 10
+
+[[main]]
+  identifier = "github"
+  pre = "github"
+  url = "https://github.com/RiverDX"
+  weight = 400
+
+# -- 页脚菜单 --
+
+[[footer]]
+  name = "标签"
+  pageRef = "tags"
+  weight = 10
+
+[[footer]]
+  name = "分类"
+  pageRef = "categories"
+  weight = 20
+
+[[footer]]
+  name = "订阅 (RSS)"
+  url = "/index.xml"
+  weight = 30
