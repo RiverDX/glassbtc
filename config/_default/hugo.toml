@@ -2,7 +2,7 @@
 # Blowfish 主题文档: https://blowfish.page/docs/configuration/
 
 theme = "blowfish"
-baseURL = "https://riverdx.github.io/btcglass/"
+baseURL = "https://riverdx.github.io/glassbtc/"
 defaultContentLanguage = "zh-cn"
 
 enableRobotsTXT = true

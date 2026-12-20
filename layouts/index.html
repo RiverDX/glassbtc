@@ -1,0 +1,39 @@
+{{ define "main" }}
+  {{ if .Site.Params.homepage.layoutSwitcher | default false }}
+    {{ partial "home/layout-switcher.html" . }}
+  {{ else }}
+    {{ $partial := print "home/" .Site.Params.homepage.layout ".html" }}
+    {{ if templates.Exists ( printf "partials/%s" $partial ) }}
+      {{ partial $partial . }}
+    {{ else }}
+      {{ partial "home/profile.html" . }}
+    {{ end }}
+  {{ end }}
+  {{/* 行情链接：加交易所就在这里复制一段改名字和链接 */}}
+  <section class="mt-6">
+    <h2 class="mt-8 text-2xl font-extrabold mb-6">行情</h2>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a
+        href="https://nonkyc.io/markets"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button
+          class="bg-transparent hover:text-primary-500 prose dark:prose-invert font-semibold py-2 px-4 border border-primary-500 hover:border-transparent rounded">
+          NoKYC ↗
+        </button>
+      </a>
+      <a
+        href="https://neoxa.exchange/markets"
+        target="_blank"
+        rel="noopener noreferrer">
+        <button
+          class="bg-transparent hover:text-primary-500 prose dark:prose-invert font-semibold py-2 px-4 border border-primary-500 hover:border-transparent rounded">
+          Neoxa ↗
+        </button>
+      </a>
+    </div>
+  </section>
+  <section>
+    {{ partial "recent-articles/main.html" . }}
+  </section>
+{{ end }}

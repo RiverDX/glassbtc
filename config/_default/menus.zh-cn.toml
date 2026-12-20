@@ -26,6 +26,12 @@
   weight = 10
 
 [[main]]
+  name = "Neoxa"
+  parent = "行情"
+  url = "https://neoxa.exchange/markets"
+  weight = 20
+
+[[main]]
   identifier = "github"
   pre = "github"
   url = "https://github.com/RiverDX"
