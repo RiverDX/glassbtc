@@ -32,6 +32,12 @@
   weight = 20
 
 [[main]]
+  name = "SafeTrade"
+  parent = "行情"
+  url = "https://safetrade.com/"
+  weight = 30
+
+[[main]]
   identifier = "github"
   pre = "github"
   url = "https://github.com/RiverDX"
