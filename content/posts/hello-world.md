@@ -7,7 +7,7 @@ tags: ["随笔"]
 categories: ["杂谈"]
 ---
 
-这是 **btcglass** 的第一篇文章。
+这是 **glassbtc** 的第一篇文章。
 
 <!--more-->
 
@@ -36,7 +36,7 @@ categories: ["杂谈"]
 | 链接 | [Hugo](https://gohugo.io/) |
 
 ```python
-print("Hello, btcglass!")
+print("Hello, glassbtc!")
 ```
 
 ---
