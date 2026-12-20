@@ -36,7 +36,7 @@ fingerprintAlgorithm = "sha512"
   showRecentItems = 12
   showMoreLink = true
   showMoreLinkDest = "posts"
-  cardView = true
+  cardView = false
   cardViewScreenWidth = true
 
 [article]
@@ -71,7 +71,7 @@ fingerprintAlgorithm = "sha512"
   showSummary = true
   showTableOfContents = true
   showCards = true
-  cardView = true
+  cardView = false
   cardViewScreenWidth = true
   groupByYear = false
 
